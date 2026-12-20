@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">לוח שנה עברי</string>
+    <string name="widget_description">לוח שנה עברי מלא: חגים, צומות, ראשי חודשים ושבתות</string>
+    <string name="main_hint">לוח שנה עברי\n\nלחיצה ארוכה על מסך הבית ← ווידג׳טים ← \"לוח שנה עברי\" ← גרירה למסך.\n\nבווידג׳ט: חיצים לדפדוף בין חודשים, לחיצה על הכותרת חוזרת להיום.</string>
+</resources>
